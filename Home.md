@@ -1,6 +1,8 @@
 # Branch Information
 Please refer to the following information about the purpose is for each branch of this repository.
 
+The branch name describes the version of Trusted Firmware.
+
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
 | v2.6/rz | active | RZ/G2H, /G2M, /G2N, /G2E, /G2L, /G2LC, /G2UL | Used for VLP/G v3.0.0 (5.10 kernel) |
