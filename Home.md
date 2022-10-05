@@ -5,8 +5,8 @@ The branch name describes the version of Trusted Firmware.
 
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
-| [v2.7/rz](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.7/rz) | preparing | RZ/G2H, /G2M, /G2N, /G2E, /G2L, /G2LC, /G2UL |  |
-| [v2.7/rzg2](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.7/rzg2) | preparing | RZ/G2H, /G2M, /G2N, /G2E |  VLP64 v1.0.13-RT and 1.0.14 (4.19 kernel) |
+| [v2.7/rz](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.7/rz) | active | RZ/G2H, /G2M, /G2N, /G2E, /G2L, /G2LC, /G2UL | VLP/G v3.0.1 (5.10 kernel) |
+| [v2.7/rzg2](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.7/rzg2) | active | RZ/G2H, /G2M, /G2N, /G2E |  VLP64 v1.0.13-RT and 1.0.14 (4.19 kernel) |
 | [v2.6/rz](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.6/rz) | active | RZ/G2H, /G2M, /G2N, /G2E, /G2L, /G2LC, /G2UL | VLP/G v3.0.0 (5.10 kernel) |
 | [v2.6/rzg2](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.6/rzg2) | active | RZ/G2H, /G2M, /G2N, /G2E | VLP64 v1.0.11 - v1.0.12 (4.19 kernel) |
 | [v2.5/rzg2l](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.5/rzg2l) | active | RZ/V2L | Only for RZ/V2L (no longer supported for RZ/G2L) Used for RZ/V2L Linux v1.0.x. Was used for RZ/G2L BSP v1.4 |
