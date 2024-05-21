@@ -17,7 +17,7 @@ Please refer to the following information about the purpose is for each branch o
 
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
-| [v2.9/rz](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.9/rz) | Preparing | RZ/G2H, /G2M, /G2N, /G2E, <br>RZ/G2L, /G2LC, /G2UL<br>RZ/V2L | VLP v3.0.5 (5.10 kernel) |
+| [v2.9/rz](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.9/rz) | Active | RZ/G2H, /G2M, /G2N, /G2E, <br>RZ/G2L, /G2LC, /G2UL<br>RZ/V2L | VLP v3.0.5 - v3.0.6 (5.10 kernel) |
 | [v2.9/rzg2](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.9/rzg2) | Active | RZ/G2H, /G2M, /G2N, /G2E |  VLP64 v1.0.17-RT (4.19 kernel) 
 | [v2.8/rzg2](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.8/rzg2) | Active | RZ/G2H, /G2M, /G2N, /G2E |  VLP64 v1.0.15-RT and 1.0.16 (4.19 kernel) |
 | [v2.7/rz](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.7/rz) | Active | RZ/G2H, /G2M, /G2N, /G2E, <br>RZ/G2L, /G2LC, /G2UL<br>RZ/V2L | VLP v3.0.1 - v3.0.4 (5.10 kernel) |
