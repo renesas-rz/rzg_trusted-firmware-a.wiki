@@ -17,8 +17,9 @@ Please refer to the following information about the purpose is for each branch o
 
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
-| [v2.9/rz](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.9/rz) | Active | RZ/G2H, /G2M, /G2N, /G2E, <br>RZ/G2L, /G2LC, /G2UL<br>RZ/V2L | VLP v3.0.5 - v3.0.6 (5.10 kernel) |
-| [2.7.0/g3s_1.0.0_rc4](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/2.7.0/g3s_1.0.0_rc4)<br>(tag) | Active | RZ/G3S | VLP v3.0.6 (5.10 kernel) <br> There is no branch, only a tag|
+| [v2.9/rz](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.9/rz) | Active | RZ/G2H, /G2M, /G2N, /G2E, <br>RZ/G2L, /G2LC, /G2UL<br>RZ/V2L | VLP v3.0.5 - v3.0.7 (5.10 kernel) |
+| [2.7.0/g3s_1.0.2](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/2.7.0/g3s_1.0.2)<br>(tag) | Active | RZ/G3S | VLP v3.0.7 (5.10 kernel) <br> There is no branch, only a tag|
+| [2.7.0/g3s_1.0.0_rc4](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/2.7.0/g3s_1.0.0_rc4)<br>(tag) | EOL | RZ/G3S | VLP v3.0.6 (5.10 kernel) <br> There is no branch, only a tag|
 | [2.7.0/v2h_1.0.4](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/2.7.0/v2h_1.0.4)<br>(tag) | Active | RZ/V2H | RZ/V2H AI SDK v5.20 (5.10 kernel) <br> There is no branch, only a tag|
 | [2.7.0/v2h_1.0.3_rc1](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/2.7.0/v2h_1.0.3_rc1)<br>(tag) | EOL | RZ/V2H | RZ/V2H AI SDK v4.00 (5.10 kernel) <br> There is no branch, only a tag|
 | [v2.9/rzg2](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.9/rzg2) | Active | RZ/G2H, /G2M, /G2N, /G2E |  VLP64 v1.0.17-RT (4.19 kernel) 
