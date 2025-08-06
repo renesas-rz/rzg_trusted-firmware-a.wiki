@@ -16,7 +16,7 @@ Please refer to the following information about the purpose is for each branch o
 
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
-| [2.10.5/rzg3e_1.2.0](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/2.7.0/g3s_1.0.2)<br>(tag) | Active | RZ/G3E | BSP 1.0.0 (6.1 kernel) <br> There is no branch, only a tag|
+| [2.10.5/rzg3e_1.2.0](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.5/rzg2l-1.00)<br>(tag) | Active | RZ/G3E | BSP 1.0.0 (6.1 kernel) <br> There is no branch, only a tag|
 | [v2.9/rz](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.9/rz) | Active | RZ/G2H, /G2M, /G2N, /G2E, <br>RZ/G2L, /G2LC, /G2UL<br>RZ/V2L | VLP v3.0.5 - v3.0.7 (5.10 kernel) |
 | [2.7.0/g3s_1.0.2](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/2.7.0/g3s_1.0.2)<br>(tag) | Active | RZ/G3S | VLP v3.0.7 (5.10 kernel) <br> There is no branch, only a tag|
 | [2.7.0/g3s_1.0.0_rc4](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/2.7.0/g3s_1.0.0_rc4)<br>(tag) | EOL | RZ/G3S | VLP v3.0.6 (5.10 kernel) <br> There is no branch, only a tag|
