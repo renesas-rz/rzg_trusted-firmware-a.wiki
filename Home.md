@@ -16,7 +16,7 @@ Please refer to the following information about the purpose is for each branch o
 
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
-| [2.10.5/rz_1.1.0](https://github.com/renesas-rz/rzg_trusted-firmware-a/releases/tag/2.10.5%2Frz_1.1.0)<br>(tag) | Active | RZ/G2L, /G2LC, G2UL<br>RZ/V2L | VLP 4.0.1 (6.1 kernel) <br> There is no branch, only a tag|
+| RZ/G2L: [2.10.5/rz_1.1.0](https://github.com/renesas-rz/rzg_trusted-firmware-a/releases/tag/2.10.5%2Frz_1.1.0) (tag)<br>RZ/G3S: [2.10.5/rz_1.1.0](https://github.com/renesas-rz/rzg_trusted-firmware-a/releases/tag/2.10.5%2Frz_1.1.0) (tag)<br>RZ/G3E: [2.10.5/rzg3e_1.2.0](https://github.com/renesas-rz/rzg_trusted-firmware-a/releases/tag/2.10.5/rzg3e_1.2.0) (tag)<br>RZ/V2H: [2.10.5/rzv2h_1.1.0](https://github.com/renesas-rz/rzg_trusted-firmware-a/releases/tag/2.10.5/rzv2h_1.1.0) (tag) | Active | RZ/G2L, G2LC, G2UL, G3S, G3E<br>RZ/V2H | VLP 4.0.1 (6.1 kernel) <br> There is no branch, only a tags
 | [2.10.5/rzv2h_1.1.0](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/2.10.5/rzv2h_1.1.0)<br>(tag) | Active | RZ/V2H | BSP 2.0.0 (6.1 kernel) <br> There is no branch, only a tag|
 | [2.10.5/rzg3e_1.2.0](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/2.10.5/rzg3e_1.2.0)<br>(tag) | Active | RZ/G3E | BSP 1.0.0 (6.1 kernel) <br> There is no branch, only a tag|
 | [v2.9/rz](https://github.com/renesas-rz/rzg_trusted-firmware-a/tree/v2.9/rz) | Active | RZ/G2H, /G2M, /G2N, /G2E, <br>RZ/G2L, /G2LC, /G2UL<br>RZ/V2L | VLP v3.0.5 - v3.0.7 (5.10 kernel) |
